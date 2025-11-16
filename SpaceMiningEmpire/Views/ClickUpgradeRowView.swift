@@ -1,3 +1,11 @@
+//
+//  ClickUpgradeRowView.swift
+//  SpaceMiningEmpire
+//
+//  Created by Cem Kaya on 11/16/25.
+//
+
+
 import SwiftUI
 
 /// View component that displays a single click upgrade row with icon, stats, and upgrade button

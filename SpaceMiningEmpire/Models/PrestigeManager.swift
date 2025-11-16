@@ -1,3 +1,11 @@
+//
+//  PrestigeManager.swift
+//  SpaceMiningEmpire
+//
+//  Created by Cem Kaya on 11/16/25.
+//
+
+
 import Foundation
 
 /// Manages the prestige system, including Stellar Shards calculation and multipliers

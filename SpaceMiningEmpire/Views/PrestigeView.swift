@@ -1,3 +1,11 @@
+//
+//  PrestigeView.swift
+//  SpaceMiningEmpire
+//
+//  Created by Cem Kaya on 11/16/25.
+//
+
+
 import SwiftUI
 
 /// Modal view for the prestige system that displays Stellar Shards and allows ascending

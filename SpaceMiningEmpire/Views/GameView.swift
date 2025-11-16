@@ -1,3 +1,11 @@
+//
+//  GameView.swift
+//  SpaceMiningEmpire
+//
+//  Created by Cem Kaya on 11/16/25.
+//
+
+
 import SwiftUI
 
 /// Main game view that displays the header and list of generators

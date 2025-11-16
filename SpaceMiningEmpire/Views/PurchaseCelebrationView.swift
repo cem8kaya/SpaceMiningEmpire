@@ -1,3 +1,11 @@
+//
+//  PurchaseCelebrationView.swift
+//  SpaceMiningEmpire
+//
+//  Created by Cem Kaya on 11/16/25.
+//
+
+
 import SwiftUI
 
 /// Celebration effect that triggers when purchasing/upgrading

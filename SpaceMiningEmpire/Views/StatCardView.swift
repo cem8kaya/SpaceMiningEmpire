@@ -1,3 +1,11 @@
+//
+//  StatCardView.swift
+//  SpaceMiningEmpire
+//
+//  Created by Cem Kaya on 11/16/25.
+//
+
+
 import SwiftUI
 
 /// A card view for displaying individual statistics

@@ -1,3 +1,11 @@
+//
+//  StarfieldView.swift
+//  SpaceMiningEmpire
+//
+//  Created by Cem Kaya on 11/16/25.
+//
+
+
 import SwiftUI
 
 /// Animated starfield background with parallax scrolling effect

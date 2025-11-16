@@ -1,3 +1,11 @@
+//
+//  Generator.swift
+//  SpaceMiningEmpire
+//
+//  Created by Cem Kaya on 11/16/25.
+//
+
+
 import Foundation
 
 /// Represents a generator that produces credits over time in the Space Mining Empire

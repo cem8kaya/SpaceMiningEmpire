@@ -1,3 +1,11 @@
+//
+//  Settings.swift
+//  SpaceMiningEmpire
+//
+//  Created by Cem Kaya on 11/16/25.
+//
+
+
 import Foundation
 import SwiftUI
 import Combine

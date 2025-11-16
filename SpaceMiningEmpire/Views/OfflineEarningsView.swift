@@ -1,3 +1,11 @@
+//
+//  OfflineEarningsView.swift
+//  SpaceMiningEmpire
+//
+//  Created by Cem Kaya on 11/16/25.
+//
+
+
 import SwiftUI
 
 /// Modal view that displays credits earned while the player was away

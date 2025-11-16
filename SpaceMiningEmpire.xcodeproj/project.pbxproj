@@ -6,17 +6,64 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		8775A6EA2EC9E6DC002EF46A /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8775A6E42EC9E6DC002EF46A /* Persistence.swift */; };
+		8775A6EB2EC9E6DC002EF46A /* SpaceMiningEmpire.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 8775A6E52EC9E6DC002EF46A /* SpaceMiningEmpire.xcdatamodeld */; };
+		8775A6ED2EC9E6DC002EF46A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8775A6E22EC9E6DC002EF46A /* Assets.xcassets */; };
+		8775A6F02EC9E73A002EF46A /* Achievement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8775A6EF2EC9E734002EF46A /* Achievement.swift */; };
+		8775A6F22EC9E74A002EF46A /* AchievementManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8775A6F12EC9E74A002EF46A /* AchievementManager.swift */; };
+		8775A6F42EC9E75C002EF46A /* ClickUpgrade.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8775A6F32EC9E75C002EF46A /* ClickUpgrade.swift */; };
+		8775A6F62EC9E766002EF46A /* Generator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8775A6F52EC9E766002EF46A /* Generator.swift */; };
+		8775A6F82EC9E770002EF46A /* PrestigeManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8775A6F72EC9E770002EF46A /* PrestigeManager.swift */; };
+		8775A6FA2EC9E77B002EF46A /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8775A6F92EC9E77B002EF46A /* Settings.swift */; };
+		8775A6FD2EC9E7A6002EF46A /* NumberFormatter+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8775A6FC2EC9E7A3002EF46A /* NumberFormatter+Extensions.swift */; };
+		8775A7002EC9E7D4002EF46A /* GameViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8775A6FF2EC9E7D3002EF46A /* GameViewModel.swift */; };
+		8775A7032EC9E7F1002EF46A /* AchievementsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8775A7022EC9E7F1002EF46A /* AchievementsView.swift */; };
+		8775A7052EC9E7FE002EF46A /* ClickUpgradeRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8775A7042EC9E7FE002EF46A /* ClickUpgradeRowView.swift */; };
+		8775A7072EC9E809002EF46A /* GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8775A7062EC9E809002EF46A /* GameView.swift */; };
+		8775A7092EC9E816002EF46A /* GeneratorRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8775A7082EC9E816002EF46A /* GeneratorRowView.swift */; };
+		8775A70B2EC9E820002EF46A /* NumberCounterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8775A70A2EC9E820002EF46A /* NumberCounterView.swift */; };
+		8775A70D2EC9E82E002EF46A /* OfflineEarningsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8775A70C2EC9E82E002EF46A /* OfflineEarningsView.swift */; };
+		8775A70F2EC9E838002EF46A /* PrestigeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8775A70E2EC9E838002EF46A /* PrestigeView.swift */; };
+		8775A7112EC9E842002EF46A /* PurchaseCelebrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8775A7102EC9E842002EF46A /* PurchaseCelebrationView.swift */; };
+		8775A7132EC9E84D002EF46A /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8775A7122EC9E84D002EF46A /* SettingsView.swift */; };
+		8775A7152EC9E857002EF46A /* StarfieldView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8775A7142EC9E857002EF46A /* StarfieldView.swift */; };
+		8775A7172EC9E861002EF46A /* StatCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8775A7162EC9E861002EF46A /* StatCardView.swift */; };
+		8775A7192EC9E869002EF46A /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8775A7182EC9E869002EF46A /* StatsView.swift */; };
+		8775A71B2EC9E875002EF46A /* TapButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8775A71A2EC9E874002EF46A /* TapButton.swift */; };
+		8775A71D2EC9E885002EF46A /* TutorialView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8775A71C2EC9E885002EF46A /* TutorialView.swift */; };
+		8775A71F2EC9E8A5002EF46A /* SpaceMiningEmpireApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8775A71E2EC9E8A5002EF46A /* SpaceMiningEmpireApp.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		8775A6CF2EC9E6D1002EF46A /* SpaceMiningEmpire.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SpaceMiningEmpire.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8775A6E22EC9E6DC002EF46A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8775A6E42EC9E6DC002EF46A /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence.swift; sourceTree = "<group>"; };
+		8775A6E82EC9E6DC002EF46A /* SpaceMiningEmpire.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = SpaceMiningEmpire.xcdatamodel; sourceTree = "<group>"; };
+		8775A6EF2EC9E734002EF46A /* Achievement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Achievement.swift; sourceTree = "<group>"; };
+		8775A6F12EC9E74A002EF46A /* AchievementManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementManager.swift; sourceTree = "<group>"; };
+		8775A6F32EC9E75C002EF46A /* ClickUpgrade.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClickUpgrade.swift; sourceTree = "<group>"; };
+		8775A6F52EC9E766002EF46A /* Generator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Generator.swift; sourceTree = "<group>"; };
+		8775A6F72EC9E770002EF46A /* PrestigeManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrestigeManager.swift; sourceTree = "<group>"; };
+		8775A6F92EC9E77B002EF46A /* Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
+		8775A6FC2EC9E7A3002EF46A /* NumberFormatter+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NumberFormatter+Extensions.swift"; sourceTree = "<group>"; };
+		8775A6FF2EC9E7D3002EF46A /* GameViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewModel.swift; sourceTree = "<group>"; };
+		8775A7022EC9E7F1002EF46A /* AchievementsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementsView.swift; sourceTree = "<group>"; };
+		8775A7042EC9E7FE002EF46A /* ClickUpgradeRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClickUpgradeRowView.swift; sourceTree = "<group>"; };
+		8775A7062EC9E809002EF46A /* GameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameView.swift; sourceTree = "<group>"; };
+		8775A7082EC9E816002EF46A /* GeneratorRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeneratorRowView.swift; sourceTree = "<group>"; };
+		8775A70A2EC9E820002EF46A /* NumberCounterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NumberCounterView.swift; sourceTree = "<group>"; };
+		8775A70C2EC9E82E002EF46A /* OfflineEarningsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineEarningsView.swift; sourceTree = "<group>"; };
+		8775A70E2EC9E838002EF46A /* PrestigeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrestigeView.swift; sourceTree = "<group>"; };
+		8775A7102EC9E842002EF46A /* PurchaseCelebrationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchaseCelebrationView.swift; sourceTree = "<group>"; };
+		8775A7122EC9E84D002EF46A /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		8775A7142EC9E857002EF46A /* StarfieldView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarfieldView.swift; sourceTree = "<group>"; };
+		8775A7162EC9E861002EF46A /* StatCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatCardView.swift; sourceTree = "<group>"; };
+		8775A7182EC9E869002EF46A /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		8775A71A2EC9E874002EF46A /* TapButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TapButton.swift; sourceTree = "<group>"; };
+		8775A71C2EC9E885002EF46A /* TutorialView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TutorialView.swift; sourceTree = "<group>"; };
+		8775A71E2EC9E8A5002EF46A /* SpaceMiningEmpireApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpaceMiningEmpireApp.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		8775A6D12EC9E6D1002EF46A /* SpaceMiningEmpire */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = SpaceMiningEmpire;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		8775A6CC2EC9E6D1002EF46A /* Frameworks */ = {
@@ -32,7 +79,7 @@
 		8775A6C62EC9E6D1002EF46A = {
 			isa = PBXGroup;
 			children = (
-				8775A6D12EC9E6D1002EF46A /* SpaceMiningEmpire */,
+				8775A6E72EC9E6DC002EF46A /* SpaceMiningEmpire */,
 				8775A6D02EC9E6D1002EF46A /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +90,71 @@
 				8775A6CF2EC9E6D1002EF46A /* SpaceMiningEmpire.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		8775A6E72EC9E6DC002EF46A /* SpaceMiningEmpire */ = {
+			isa = PBXGroup;
+			children = (
+				8775A71E2EC9E8A5002EF46A /* SpaceMiningEmpireApp.swift */,
+				8775A7012EC9E7E9002EF46A /* Views */,
+				8775A6FE2EC9E7C3002EF46A /* ViewModels */,
+				8775A6FB2EC9E78D002EF46A /* Utilities */,
+				8775A6EE2EC9E724002EF46A /* Models */,
+				8775A6E22EC9E6DC002EF46A /* Assets.xcassets */,
+				8775A6E42EC9E6DC002EF46A /* Persistence.swift */,
+				8775A6E52EC9E6DC002EF46A /* SpaceMiningEmpire.xcdatamodeld */,
+			);
+			path = SpaceMiningEmpire;
+			sourceTree = "<group>";
+		};
+		8775A6EE2EC9E724002EF46A /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				8775A6EF2EC9E734002EF46A /* Achievement.swift */,
+				8775A6F12EC9E74A002EF46A /* AchievementManager.swift */,
+				8775A6F32EC9E75C002EF46A /* ClickUpgrade.swift */,
+				8775A6F52EC9E766002EF46A /* Generator.swift */,
+				8775A6F72EC9E770002EF46A /* PrestigeManager.swift */,
+				8775A6F92EC9E77B002EF46A /* Settings.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		8775A6FB2EC9E78D002EF46A /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				8775A6FC2EC9E7A3002EF46A /* NumberFormatter+Extensions.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		8775A6FE2EC9E7C3002EF46A /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				8775A6FF2EC9E7D3002EF46A /* GameViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		8775A7012EC9E7E9002EF46A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				8775A7022EC9E7F1002EF46A /* AchievementsView.swift */,
+				8775A7042EC9E7FE002EF46A /* ClickUpgradeRowView.swift */,
+				8775A7062EC9E809002EF46A /* GameView.swift */,
+				8775A7082EC9E816002EF46A /* GeneratorRowView.swift */,
+				8775A70A2EC9E820002EF46A /* NumberCounterView.swift */,
+				8775A70C2EC9E82E002EF46A /* OfflineEarningsView.swift */,
+				8775A70E2EC9E838002EF46A /* PrestigeView.swift */,
+				8775A7102EC9E842002EF46A /* PurchaseCelebrationView.swift */,
+				8775A7122EC9E84D002EF46A /* SettingsView.swift */,
+				8775A7142EC9E857002EF46A /* StarfieldView.swift */,
+				8775A7162EC9E861002EF46A /* StatCardView.swift */,
+				8775A7182EC9E869002EF46A /* StatsView.swift */,
+				8775A71A2EC9E874002EF46A /* TapButton.swift */,
+				8775A71C2EC9E885002EF46A /* TutorialView.swift */,
+			);
+			path = Views;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -59,9 +171,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				8775A6D12EC9E6D1002EF46A /* SpaceMiningEmpire */,
 			);
 			name = SpaceMiningEmpire;
 			packageProductDependencies = (
@@ -109,6 +218,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8775A6ED2EC9E6DC002EF46A /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +229,31 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8775A7192EC9E869002EF46A /* StatsView.swift in Sources */,
+				8775A7112EC9E842002EF46A /* PurchaseCelebrationView.swift in Sources */,
+				8775A6EA2EC9E6DC002EF46A /* Persistence.swift in Sources */,
+				8775A71B2EC9E875002EF46A /* TapButton.swift in Sources */,
+				8775A7052EC9E7FE002EF46A /* ClickUpgradeRowView.swift in Sources */,
+				8775A6EB2EC9E6DC002EF46A /* SpaceMiningEmpire.xcdatamodeld in Sources */,
+				8775A6FA2EC9E77B002EF46A /* Settings.swift in Sources */,
+				8775A7172EC9E861002EF46A /* StatCardView.swift in Sources */,
+				8775A6F02EC9E73A002EF46A /* Achievement.swift in Sources */,
+				8775A6F62EC9E766002EF46A /* Generator.swift in Sources */,
+				8775A6F82EC9E770002EF46A /* PrestigeManager.swift in Sources */,
+				8775A7092EC9E816002EF46A /* GeneratorRowView.swift in Sources */,
+				8775A6F22EC9E74A002EF46A /* AchievementManager.swift in Sources */,
+				8775A70D2EC9E82E002EF46A /* OfflineEarningsView.swift in Sources */,
+				8775A7152EC9E857002EF46A /* StarfieldView.swift in Sources */,
+				8775A6F42EC9E75C002EF46A /* ClickUpgrade.swift in Sources */,
+				8775A7002EC9E7D4002EF46A /* GameViewModel.swift in Sources */,
+				8775A7032EC9E7F1002EF46A /* AchievementsView.swift in Sources */,
+				8775A71F2EC9E8A5002EF46A /* SpaceMiningEmpireApp.swift in Sources */,
+				8775A70F2EC9E838002EF46A /* PrestigeView.swift in Sources */,
+				8775A70B2EC9E820002EF46A /* NumberCounterView.swift in Sources */,
+				8775A71D2EC9E885002EF46A /* TutorialView.swift in Sources */,
+				8775A7072EC9E809002EF46A /* GameView.swift in Sources */,
+				8775A6FD2EC9E7A6002EF46A /* NumberFormatter+Extensions.swift in Sources */,
+				8775A7132EC9E84D002EF46A /* SettingsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -332,6 +467,19 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		8775A6E52EC9E6DC002EF46A /* SpaceMiningEmpire.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				8775A6E82EC9E6DC002EF46A /* SpaceMiningEmpire.xcdatamodel */,
+			);
+			currentVersion = 8775A6E82EC9E6DC002EF46A /* SpaceMiningEmpire.xcdatamodel */;
+			path = SpaceMiningEmpire.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
 	};
 	rootObject = 8775A6C72EC9E6D1002EF46A /* Project object */;
 }

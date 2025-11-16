@@ -1,3 +1,11 @@
+//
+//  NumberCounterView.swift
+//  SpaceMiningEmpire
+//
+//  Created by Cem Kaya on 11/16/25.
+//
+
+
 import SwiftUI
 
 /// Animated number counter that smoothly transitions from old to new values

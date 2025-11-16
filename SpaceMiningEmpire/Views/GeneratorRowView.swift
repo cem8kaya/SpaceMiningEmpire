@@ -1,3 +1,11 @@
+//
+//  GeneratorRowView.swift
+//  SpaceMiningEmpire
+//
+//  Created by Cem Kaya on 11/16/25.
+//
+
+
 import SwiftUI
 
 /// View component that displays a single generator row with icon, stats, and upgrade button
